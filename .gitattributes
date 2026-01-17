@@ -1,0 +1,6 @@
+# Ignore legacy archive from language stats
+legacy_archive/** linguist-vendored
+legacy_archive/** linguist-generated
+
+# If you specifically want to ignore the report.html
+legacy_archive/report.html linguist-generated
