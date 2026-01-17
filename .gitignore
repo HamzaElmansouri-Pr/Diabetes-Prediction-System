@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs
+.idea/
+.vscode/
+
+# Project specific
+# Models are often large and binary, better stored in DVC or S3, but can be committed if small
+# models/*.joblib 
+
+# Data
+# training/data/*.xlsx
+# *.xlsx
+
+# OS
+.DS_Store
+Thumbs.db

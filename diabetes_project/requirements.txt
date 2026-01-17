@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+scikit-learn
+pandas
+xgboost
+joblib
+streamlit
+requests
+python-multipart
+openpyxl
